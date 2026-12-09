@@ -1,5 +1,4 @@
-dashboard.png
-star.png
+
 
 # Retail Sales Analytics & Data Warehouse
 
@@ -7,6 +6,14 @@ star.png
 This project focuses on building a Retail Sales Data Warehouse and an interactive Business Intelligence dashboard using SQL Server and Power BI.
 
 The project uses retail transaction data containing 541,909 records to analyze sales performance and generate meaningful business insights.
+
+## Project Screenshots
+
+### Power BI Dashboard
+![Retail Sales Dashboard](dashboard.png)
+
+### Star Schema Diagram
+![Retail Star Schema](star.png)
 
 ## Technologies Used
 - SQL Server 2025 Express

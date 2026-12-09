@@ -1,3 +1,6 @@
+dashboard.png
+star.png
+
 # Retail Sales Analytics & Data Warehouse
 
 ## Project Overview
